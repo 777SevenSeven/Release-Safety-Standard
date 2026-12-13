@@ -5,6 +5,15 @@ Agent checklist for safe delivery: how changes get branched, exposed, shipped an
 **Prerequisites:** Browser-Extension-Engineering-Standard checklist items relevant to the change are done (tests green, audit current), and Browser-Extension-QA has produced evidence for user-facing behavior changes.
 **Next repo:** README-Engineering-Standard (presentation) → then loop back to Growth-Engineering-Standard for the next measurement cycle.
 
+## G0 — release-governance (required for anything headed to a store)
+
+- [ ] Applicable skills determined via `skills/release-governance/references/skill-dependencies.md` — no silent skips
+- [ ] Each applicable check delivered a `skill-report` (PASS/FAIL/BLOCKED/NOT_APPLICABLE+reason/HUMAN_REVIEW)
+- [ ] `release-manifest.yaml` aggregates all checks; any FAIL/BLOCKED stops the release
+- [ ] Package built, tested as artifact, SHA-256 recorded, freeze declared
+- [ ] `release-report.md` presented; **explicit human authorization received** before any store submission
+- [ ] Policies honored: `policies/no-premature-publishing.md`, `policies/artifact-integrity.md`, `policies/human-approval.md`
+
 ## L1 — git-workflow
 
 - [ ] Work on a branch (`feature/`, `fix/`, `chore/`) — never direct to `main`

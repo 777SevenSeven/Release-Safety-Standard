@@ -1,0 +1,20 @@
+# Skill report — one per executed skill/check.
+# Statuses: PASS | FAIL | BLOCKED | NOT_APPLICABLE | HUMAN_REVIEW
+
+skill: "<skill name, e.g. /accessibility>"
+check: "<gate name, e.g. accessibility>"
+status: "PENDING"
+
+summary: "<one-line result>"
+
+evidence:
+  - "<command run / test result / audit score / file refs>"
+
+findings: []            # list of problems when status is FAIL
+# - severity: high|medium|low
+#   description: "..."
+#   location: "file:line or surface"
+
+reason: ""             # REQUIRED when status is NOT_APPLICABLE or BLOCKED
+
+follow-ups: []          # suggested next actions, not blocking

@@ -1,0 +1,70 @@
+# Release manifest — fill one per release candidate.
+# Statuses: PASS | FAIL | BLOCKED | NOT_APPLICABLE (reason required) | HUMAN_REVIEW
+
+release:
+  product: "<extension name>"
+  version: "<semver>"
+  target_stores: [chrome-web-store, edge-addons, firefox-amo]   # subset as authorized
+  branch: "<release branch>"
+  baseline_tag: "<last stable tag>"
+  status: "IN_PROGRESS"   # IN_PROGRESS | TECHNICALLY_APPROVED | AWAITING_HUMAN | AUTHORIZED | PUBLISHED | ABORTED
+
+artifact:
+  package_path: "<path to zip/package>"
+  sha256: "<hash of validated artifact>"
+  validated_at: "<ISO date>"
+  frozen: true
+
+checks:
+  code_review:
+    status: "PENDING"
+    evidence: ""
+  permissions_security:
+    status: "PENDING"
+    evidence: ""
+  i18n:
+    status: "PENDING"
+    evidence: ""
+  accessibility:
+    status: "PENDING"
+    evidence: ""
+  seo:
+    status: "PENDING"
+    evidence: ""
+  analytics_privacy:
+    status: "PENDING"
+    evidence: ""
+  functional_qa:
+    status: "PENDING"
+    evidence: ""
+  regression:
+    status: "PENDING"
+    evidence: ""
+  cross_browser:
+    status: "PENDING"
+    evidence: ""
+  engineering_audit:
+    status: "PENDING"
+    evidence: ""
+  release_audit:
+    status: "PENDING"
+    evidence: ""
+  versioning:
+    status: "PENDING"
+    evidence: ""
+  git_safety:
+    status: "PENDING"
+    evidence: ""
+  rollback_plan:
+    status: "PENDING"
+    evidence: ""
+  store_listings:
+    status: "PENDING"
+    evidence: ""
+
+submission:
+  authorized_by: ""
+  authorized_at: ""
+  store_ids: {}        # e.g. chrome: "<item id>", edge: "<product id>", amo: "<slug>"
+  submitted_at: {}
+  review_status: {}
