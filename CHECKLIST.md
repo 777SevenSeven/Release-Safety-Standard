@@ -2,7 +2,7 @@
 
 Agent checklist for safe delivery: how changes get branched, exposed, shipped and recovered.
 
-**Prerequisites:** Browser-Extension-Engineering-Standard checklist items relevant to the change are done (tests green, audit current).
+**Prerequisites:** Browser-Extension-Engineering-Standard checklist items relevant to the change are done (tests green, audit current), and Browser-Extension-QA has produced evidence for user-facing behavior changes.
 **Next repo:** README-Engineering-Standard (presentation) → then loop back to Growth-Engineering-Standard for the next measurement cycle.
 
 ## L1 — git-workflow

@@ -4,7 +4,7 @@ A modular system of Agent Skills for the **safety layer** of software delivery: 
 
 Written for browser-extension workflows (references `chrome.storage`, store rollouts) but the practices are product-agnostic.
 
-**Siblings:** [Browser-Extension-Engineering-Standard](https://github.com/777SevenSeven/Browser-Extension-Engineering-Standard) (build quality, permissions, analytics instrumentation, audit gates, semver) · [Growth-Engineering-Standard](https://github.com/777SevenSeven/Growth-Engineering-Standard) · [README-Engineering-Standard](https://github.com/777SevenSeven/README-Engineering-Standard)
+**Siblings:** [Browser-Extension-Engineering-Standard](https://github.com/777SevenSeven/Browser-Extension-Engineering-Standard) (build quality, permissions, analytics instrumentation, audit gates, semver) · [Browser-Extension-QA](https://github.com/777SevenSeven/Browser-Extension-QA) (behavioral validation + evidence that feeds `/release-audit`) · [Growth-Engineering-Standard](https://github.com/777SevenSeven/Growth-Engineering-Standard) · [README-Engineering-Standard](https://github.com/777SevenSeven/README-Engineering-Standard)
 
 ## The layered pipeline
 
