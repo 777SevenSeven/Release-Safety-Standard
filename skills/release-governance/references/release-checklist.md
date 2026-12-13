@@ -12,7 +12,7 @@ Run top to bottom once per release candidate. Each item maps to a manifest check
 
 - [ ] code_review — `/code-quality` evidence attached
 - [ ] permissions_security — permission diffs reviewed, privacy reviewed
-- [ ] i18n — locales complete for shipped strings (or N/A)
+- [ ] i18n — locales complete for shipped strings; package `_locales/` covers intended store markets (or N/A)
 - [ ] accessibility — popup/pages audited (or N/A)
 - [ ] seo — public surfaces checked (or N/A)
 - [ ] analytics_privacy — instrumentation matches docs, zero-telemetry claims verified (or N/A)
@@ -24,7 +24,7 @@ Run top to bottom once per release candidate. Each item maps to a manifest check
 - [ ] versioning — semver bump, changelog, tag done
 - [ ] git_safety — branch/PR/merge rules followed
 - [ ] rollback_plan — documented; tested if MINOR/MAJOR/data-migration
-- [ ] store_listings — drafts ready (descriptions, screenshots, search terms) — submission still gated
+- [ ] store_listings — drafts ready (descriptions, screenshots, search terms); listing locales verified against package `_locales/` — submission still gated
 
 ## Artifact integrity
 
